@@ -273,7 +273,8 @@
       "team_formation": "student",
       "grading": {
         "mode": "off"
-      }
+      },
+      "locked": true
     },
     {
       "slug": "691-itds242-lab12",
